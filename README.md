@@ -6,7 +6,7 @@ Explore Indian election results by constituency, party and election year. The ap
 
 ## 2024 analysis
 
-How many candidates contested each seat? The Maharashtra Assembly averaged **14.4 candidates per seat**, compared with **15.4** in the Lok Sabha election. These figures describe two separate elections at different levels of government.
+How many candidates contested each seat? The Maharashtra Assembly averaged **14.4 candidates per seat**, compared with **15.4** in the Lok Sabha election. The median was **13 candidates** in both elections. Karur had the largest Lok Sabha field (54), while Majalgaon had the largest Assembly field in Maharashtra (34).
 
 | Election | Seats | Candidate entries | Candidates per seat |
 | --- | ---: | ---: | ---: |
@@ -39,8 +39,8 @@ Use Node.js 22 or later. From the repository root, run `npm ci` and `npm start`.
 
 Run `node tools/check-result-math.mjs` for calculation checks and `npm run build` to generate the site in `dist/`. See [package scripts](package.json) for additional checks.
 
-Account services require separate configuration. See [.env.example](.env.example) for variable names. Keep credentials in an untracked local environment file. The Windows utility `Finish-Connection.cmd` uploads data to a configured backend and is unnecessary for browsing results.
+Account services require separate configuration. See [.env.example](.env.example) for variable names. Keep credentials in an untracked local environment file. The Windows utility `tools/Finish-Connection.cmd` uploads data to a configured backend and is unnecessary for browsing results.
 
 ## Coverage and limitations
 
-The 2024 figures above come from the repository’s result files. Historical boundaries, some local election rosters and candidate biographies are incomplete. Missing vote counts should remain unavailable. Check the [source inventory](docs/IMPLEMENTATION-INVENTORY.md) before comparing elections. The news examples and separate social preview are outside this analysis.
+The 2024 figures above come from the repository’s result files. Historical boundaries, some local election rosters and candidate biographies are incomplete. Missing vote counts should remain unavailable. Check the [source inventory](docs/IMPLEMENTATION-INVENTORY.md) before comparing elections. The news examples and [separate social preview](experiments/social-posts-preview/) are outside this analysis.

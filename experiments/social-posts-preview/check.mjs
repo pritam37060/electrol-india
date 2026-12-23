@@ -28,7 +28,7 @@ if(!process.argv.includes('--browser'))process.exit(0);
 // Standalone Chromium with all DNS blocked, background networking disabled,
 // no profile/extensions, and all browser requests fulfilled from local memory.
 // This test never loads X, Sansad, Microsoft diagnostics or production services.
-const {launchBrowser}=await import('../tools/browser.mjs');
+const {launchBrowser}=await import('../../tools/browser.mjs');
 const browser=await launchBrowser({args:['--disable-background-networking','--disable-breakpad','--disable-crash-reporter','--disable-component-update','--disable-domain-reliability','--disable-sync','--no-first-run','--no-default-browser-check','--host-resolver-rules=MAP * ~NOTFOUND']});
 const context=await browser.newContext({serviceWorkers:'block'}),page=await context.newPage(),errors=[],blocked=[];
 await context.route('**/*',async route=>{const u=new URL(route.request().url());if(u.origin==='http://127.0.0.1:8125')return route.fulfill({contentType:'text/html',body:html});blocked.push(u.origin);return route.abort();});

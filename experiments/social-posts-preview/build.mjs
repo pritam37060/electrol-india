@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 export const here=path.dirname(fileURLToPath(import.meta.url));
-const root=path.dirname(here);
+const root=path.dirname(path.dirname(here));
 function handleOf(value){
  const raw=String(value||'').trim();
  if(/^@?[a-zA-Z0-9_]{1,15}$/.test(raw))return raw.replace(/^@/,'');

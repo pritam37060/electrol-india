@@ -1,5 +1,9 @@
 # Electrol India
 
+**[Open the live 2024 dashboard ↗](https://pritam37060.github.io/electrol-india/)**
+
+Compare seats and vote shares, filter by region, and select a constituency to see every candidate’s result. Export the filtered results as CSV. No sign-in required.
+
 Explore Indian election results by constituency, party and election year. The application combines candidate records, maps and comparison charts so readers can see where parties won seats and how votes were distributed.
 
 [Data sources and coverage](docs/IMPLEMENTATION-INVENTORY.md) · [Election datasets](data/results/) · [Calculation checks](tools/check-result-math.mjs)
